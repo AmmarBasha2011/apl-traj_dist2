@@ -1,20 +1,20 @@
 {
-  "name": "traj_dist2",
-  "package": "traj_dist2",
-  "version": "1.0.0",
-  "title": "مكتبة traj_dist2 — مكتبة traj_dist للغة APL للغة APL",
-  "description": "مكتبة traj_dist للغة APL. كلمات عربية للغة APL تلف حزمة traj_dist.",
-  "entry": "traj_dist2_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "traj_dist2"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "traj_dist2"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-traj_dist2"
+ "name": "traj_dist2",
+ "package": "traj_dist2",
+ "version": "1.0.0",
+ "title": "مكتبة traj_dist2 للغة APL",
+ "description": "مكتبة traj_dist للغة APL. كلمات عربية للغة APL تلف حزمة traj_dist.",
+ "entry": "traj_dist2_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "traj_dist2"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "traj_dist2"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-traj_dist2"
 }
